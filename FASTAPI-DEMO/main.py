@@ -52,4 +52,4 @@ async def create_band(band_data: BandCreate) -> BandWithID:
     BANDS.append(band)
     return band
 
-##git 测试 
+#
