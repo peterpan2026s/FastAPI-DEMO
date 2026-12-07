@@ -40,3 +40,4 @@ class BandCreate(BandBase):    # 用于post请求
 class Band(BandBase, table=True):   # Band表创建
     id: int = Field(default=None, primary_key=True)
     albums: list[Album] = Relationship(back_populates="band")     # Album映射：查band时同时查albums
+    date_formed: date | None

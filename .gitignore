@@ -15,12 +15,14 @@
 # 3.放行管理的核心目录
 # ==========================
 !/FASTAPI-DEMO/
+!/FASTAPI-DEMO/migrations/
 !/FASTAPI-DEMO/**/*.py
 !/FASTAPI-DEMO/**/*.ipynb
 !/FASTAPI-DEMO/**/*.md
 !/FASTAPI-DEMO/**/*.txt
 !/FASTAPI-DEMO/**/*.http
-
+!/FASTAPI-DEMO/**/script.py.mako
+!/FASTAPI-DEMO/**/*.ini
 # ==========================
 # 4.黑名单
 # ==========================

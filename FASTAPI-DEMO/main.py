@@ -2,16 +2,12 @@ from fastapi import FastAPI, HTTPException, Path, Query, Depends
 from model import GenreURLChoices, Album, BandCreate, Band
 from typing import Annotated
 from sqlmodel import Session, select
-from contextlib import asynccontextmanager
 from db import init_db, get_session
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):   # 为fastapi定义lifespan事件：指定数据库启动事件
-    init_db()
-    yield
 
 
-app = FastAPI(lifespan=lifespan)
+
+app = FastAPI()
 
 BANDS = [
     {'id': 1, 'name': 'The Kinks', 'genre': 'Rock'},
